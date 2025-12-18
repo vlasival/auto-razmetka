@@ -1,0 +1,596 @@
+{
+  "text": "Группа Queen играла рок и хард-рок, сочетая театральность и сложные аранжировки. \nВ состав входили вокалист и композитор Фредди Меркьюри, гитарист и композитор Брайан Мэй, drummer и композитор Роджер Тейлор, а также бас-гитарист Джон Дикон. \nРанние записи группы делались на Trident Studios, а позже часть работы проходила на Mountain Studios. Выпуском релизов в Великобритании занимался EMI, а в США — Elektra Records. \nАльбом A Night at the Opera был выпущен на EMI и спродюсирован Роем Томасом Бейкером. В него вошло произведение Bohemian Rhapsody, сочинённое Фредди Меркьюри. \nАльбом News of the World подарил миру гимны We Will Rock You (композитор Брайан Мэй) и We Are the Champions (композитор Фредди Меркьюри). \nНа альбоме The Game, выпущенном через Elektra Records, группа записала хит Another One Bites the Dust, который сочинил Джон Дикон. \nВо многих треках Queen использовали электрогитару, бас-гитару, ударные и фортепиано, а сценический звук во многом строился вокруг фирменной гитары Red Special Брайана Мэя. \nВ 1985 году Queen выступили на событии/фестивале Live Aid, дав знаменитый концерт на Wembley Stadium в Лондоне. \nВ поддержку релизов группа ездила в тур The Magic Tour, где исполняла Bohemian Rhapsody и We Will Rock You на больших стадионах. \nЗа вклад в музыку Queen получили награду Grammy Lifetime Achievement Award, а песни группы стали визитной карточкой рок-культуры.",
+  "objects": [
+    {
+      "id": "E1",
+      "type": "MusicBand",
+      "label": "Queen"
+    },
+    {
+      "id": "E2",
+      "type": "MusicGenre",
+      "label": "рок"
+    },
+    {
+      "id": "E3",
+      "type": "MusicGenre",
+      "label": "хард-рок"
+    },
+    {
+      "id": "E4",
+      "type": "Person",
+      "label": "Фредди Меркьюри"
+    },
+    {
+      "id": "E5",
+      "type": "Person",
+      "label": "Брайан Мэй"
+    },
+    {
+      "id": "E6",
+      "type": "Person",
+      "label": "Роджер Тейлор"
+    },
+    {
+      "id": "E7",
+      "type": "Person",
+      "label": "Джон Дикон"
+    },
+    {
+      "id": "E8",
+      "type": "RecordingStudio",
+      "label": "Trident Studios"
+    },
+    {
+      "id": "E9",
+      "type": "RecordingStudio",
+      "label": "Mountain Studios"
+    },
+    {
+      "id": "E10",
+      "type": "Country",
+      "label": "Великобритания"
+    },
+    {
+      "id": "E11",
+      "type": "RecordLabel",
+      "label": "EMI"
+    },
+    {
+      "id": "E12",
+      "type": "Country",
+      "label": "США"
+    },
+    {
+      "id": "E13",
+      "type": "RecordLabel",
+      "label": "Elektra Records"
+    },
+    {
+      "id": "E14",
+      "type": "Album",
+      "label": "A Night at the Opera"
+    },
+    {
+      "id": "E15",
+      "type": "Person",
+      "label": "Рой Томас Бейкер"
+    },
+    {
+      "id": "E16",
+      "type": "Song",
+      "label": "Bohemian Rhapsody"
+    },
+    {
+      "id": "E17",
+      "type": "Album",
+      "label": "News of the World"
+    },
+    {
+      "id": "E18",
+      "type": "Song",
+      "label": "We Will Rock You"
+    },
+    {
+      "id": "E19",
+      "type": "Song",
+      "label": "We Are the Champions"
+    },
+    {
+      "id": "E20",
+      "type": "Album",
+      "label": "The Game"
+    },
+    {
+      "id": "E21",
+      "type": "Song",
+      "label": "Another One Bites the Dust"
+    },
+    {
+      "id": "E22",
+      "type": "Instrument",
+      "label": "Red Special"
+    },
+    {
+      "id": "E23",
+      "type": "Year",
+      "label": "1985"
+    },
+    {
+      "id": "E24",
+      "type": "Event",
+      "label": "Live Aid"
+    },
+    {
+      "id": "E25",
+      "type": "Venue",
+      "label": "Wembley Stadium"
+    },
+    {
+      "id": "E26",
+      "type": "City",
+      "label": "Лондон"
+    },
+    {
+      "id": "E27",
+      "type": "Tour",
+      "label": "The Magic Tour"
+    },
+    {
+      "id": "E28",
+      "type": "Award",
+      "label": "Grammy Lifetime Achievement Award"
+    },
+    {
+      "id": "E29",
+      "type": "CulturalConcept",
+      "label": "рок-культура"
+    }
+  ],
+  "mentions": [
+    {
+      "mention_id": "M1",
+      "object_id": "E1",
+      "start": 7,
+      "end": 12,
+      "text": "Queen"
+    },
+    {
+      "mention_id": "M2",
+      "object_id": "E1",
+      "start": 869,
+      "end": 874,
+      "text": "Queen"
+    },
+    {
+      "mention_id": "M3",
+      "object_id": "E1",
+      "start": 1037,
+      "end": 1042,
+      "text": "Queen"
+    },
+    {
+      "mention_id": "M4",
+      "object_id": "E1",
+      "start": 1286,
+      "end": 1291,
+      "text": "Queen"
+    },
+    {
+      "mention_id": "M5",
+      "object_id": "E2",
+      "start": 20,
+      "end": 23,
+      "text": "рок"
+    },
+    {
+      "mention_id": "M6",
+      "object_id": "E3",
+      "start": 26,
+      "end": 34,
+      "text": "хард-рок"
+    },
+    {
+      "mention_id": "M7",
+      "object_id": "E4",
+      "start": 121,
+      "end": 136,
+      "text": "Фредди Меркьюри"
+    },
+    {
+      "mention_id": "M8",
+      "object_id": "E4",
+      "start": 563,
+      "end": 578,
+      "text": "Фредди Меркьюри"
+    },
+    {
+      "mention_id": "M9",
+      "object_id": "E4",
+      "start": 701,
+      "end": 716,
+      "text": "Фредди Меркьюри"
+    },
+    {
+      "mention_id": "M10",
+      "object_id": "E5",
+      "start": 160,
+      "end": 170,
+      "text": "Брайан Мэй"
+    },
+    {
+      "mention_id": "M11",
+      "object_id": "E5",
+      "start": 654,
+      "end": 664,
+      "text": "Брайан Мэй"
+    },
+    {
+      "mention_id": "M12",
+      "object_id": "E6",
+      "start": 193,
+      "end": 206,
+      "text": "Роджер Тейлор"
+    },
+    {
+      "mention_id": "M13",
+      "object_id": "E7",
+      "start": 229,
+      "end": 239,
+      "text": "Джон Дикон"
+    },
+    {
+      "mention_id": "M14",
+      "object_id": "E7",
+      "start": 839,
+      "end": 849,
+      "text": "Джон Дикон"
+    },
+    {
+      "mention_id": "M15",
+      "object_id": "E8",
+      "start": 275,
+      "end": 290,
+      "text": "Trident Studios"
+    },
+    {
+      "mention_id": "M16",
+      "object_id": "E9",
+      "start": 326,
+      "end": 342,
+      "text": "Mountain Studios"
+    },
+    {
+      "mention_id": "M17",
+      "object_id": "E10",
+      "start": 363,
+      "end": 377,
+      "text": "Великобритании"
+    },
+    {
+      "mention_id": "M18",
+      "object_id": "E11",
+      "start": 388,
+      "end": 391,
+      "text": "EMI"
+    },
+    {
+      "mention_id": "M19",
+      "object_id": "E11",
+      "start": 464,
+      "end": 467,
+      "text": "EMI"
+    },
+    {
+      "mention_id": "M20",
+      "object_id": "E12",
+      "start": 397,
+      "end": 400,
+      "text": "США"
+    },
+    {
+      "mention_id": "M21",
+      "object_id": "E13",
+      "start": 403,
+      "end": 418,
+      "text": "Elektra Records"
+    },
+    {
+      "mention_id": "M22",
+      "object_id": "E13",
+      "start": 758,
+      "end": 773,
+      "text": "Elektra Records"
+    },
+    {
+      "mention_id": "M23",
+      "object_id": "E14",
+      "start": 428,
+      "end": 448,
+      "text": "A Night at the Opera"
+    },
+    {
+      "mention_id": "M24",
+      "object_id": "E15",
+      "start": 484,
+      "end": 505,
+      "text": "Роем Томасом Бейкером"
+    },
+    {
+      "mention_id": "M25",
+      "object_id": "E16",
+      "start": 533,
+      "end": 550,
+      "text": "Bohemian Rhapsody"
+    },
+    {
+      "mention_id": "M26",
+      "object_id": "E16",
+      "start": 1208,
+      "end": 1225,
+      "text": "Bohemian Rhapsody"
+    },
+    {
+      "mention_id": "M27",
+      "object_id": "E17",
+      "start": 588,
+      "end": 605,
+      "text": "News of the World"
+    },
+    {
+      "mention_id": "M28",
+      "object_id": "E18",
+      "start": 625,
+      "end": 641,
+      "text": "We Will Rock You"
+    },
+    {
+      "mention_id": "M29",
+      "object_id": "E18",
+      "start": 1228,
+      "end": 1244,
+      "text": "We Will Rock You"
+    },
+    {
+      "mention_id": "M30",
+      "object_id": "E19",
+      "start": 668,
+      "end": 688,
+      "text": "We Are the Champions"
+    },
+    {
+      "mention_id": "M31",
+      "object_id": "E20",
+      "start": 731,
+      "end": 739,
+      "text": "The Game"
+    },
+    {
+      "mention_id": "M32",
+      "object_id": "E21",
+      "start": 795,
+      "end": 821,
+      "text": "Another One Bites the Dust"
+    },
+    {
+      "mention_id": "M33",
+      "object_id": "E22",
+      "start": 999,
+      "end": 1010,
+      "text": "Red Special"
+    },
+    {
+      "mention_id": "M34",
+      "object_id": "E5",
+      "start": 1011,
+      "end": 1022,
+      "text": "Брайана Мэя"
+    },
+    {
+      "mention_id": "M35",
+      "object_id": "E23",
+      "start": 1027,
+      "end": 1036,
+      "text": "1985 году"
+    },
+    {
+      "mention_id": "M36",
+      "object_id": "E24",
+      "start": 1074,
+      "end": 1082,
+      "text": "Live Aid"
+    },
+    {
+      "mention_id": "M37",
+      "object_id": "E25",
+      "start": 1110,
+      "end": 1125,
+      "text": "Wembley Stadium"
+    },
+    {
+      "mention_id": "M38",
+      "object_id": "E26",
+      "start": 1128,
+      "end": 1135,
+      "text": "Лондоне"
+    },
+    {
+      "mention_id": "M39",
+      "object_id": "E27",
+      "start": 1178,
+      "end": 1192,
+      "text": "The Magic Tour"
+    },
+    {
+      "mention_id": "M40",
+      "object_id": "E28",
+      "start": 1309,
+      "end": 1342,
+      "text": "Grammy Lifetime Achievement Award"
+    },
+    {
+      "mention_id": "M41",
+      "object_id": "E29",
+      "start": 1384,
+      "end": 1396,
+      "text": "рок-культуры"
+    }
+  ],
+  "relations": [
+    {
+      "subj": "E1",
+      "pred": "playsGenre",
+      "obj": "E2"
+    },
+    {
+      "subj": "E1",
+      "pred": "playsGenre",
+      "obj": "E3"
+    },
+    {
+      "subj": "E1",
+      "pred": "hasMember",
+      "obj": "E4"
+    },
+    {
+      "subj": "E1",
+      "pred": "hasMember",
+      "obj": "E5"
+    },
+    {
+      "subj": "E1",
+      "pred": "hasMember",
+      "obj": "E6"
+    },
+    {
+      "subj": "E1",
+      "pred": "hasMember",
+      "obj": "E7"
+    },
+    {
+      "subj": "E1",
+      "pred": "recordedAt",
+      "obj": "E8"
+    },
+    {
+      "subj": "E1",
+      "pred": "recordedAt",
+      "obj": "E9"
+    },
+    {
+      "subj": "E1",
+      "pred": "releasedBy",
+      "obj": "E11"
+    },
+    {
+      "subj": "E1",
+      "pred": "releasedBy",
+      "obj": "E13"
+    },
+    {
+      "subj": "E14",
+      "pred": "releasedBy",
+      "obj": "E11"
+    },
+    {
+      "subj": "E14",
+      "pred": "producedBy",
+      "obj": "E15"
+    },
+    {
+      "subj": "E14",
+      "pred": "includesWork",
+      "obj": "E16"
+    },
+    {
+      "subj": "E16",
+      "pred": "composedBy",
+      "obj": "E4"
+    },
+    {
+      "subj": "E17",
+      "pred": "includesWork",
+      "obj": "E18"
+    },
+    {
+      "subj": "E17",
+      "pred": "includesWork",
+      "obj": "E19"
+    },
+    {
+      "subj": "E18",
+      "pred": "composedBy",
+      "obj": "E5"
+    },
+    {
+      "subj": "E19",
+      "pred": "composedBy",
+      "obj": "E4"
+    },
+    {
+      "subj": "E20",
+      "pred": "releasedBy",
+      "obj": "E13"
+    },
+    {
+      "subj": "E20",
+      "pred": "includesWork",
+      "obj": "E21"
+    },
+    {
+      "subj": "E21",
+      "pred": "composedBy",
+      "obj": "E7"
+    },
+    {
+      "subj": "E5",
+      "pred": "usesInstrument",
+      "obj": "E22"
+    },
+    {
+      "subj": "E1",
+      "pred": "performedAt",
+      "obj": "E24"
+    },
+    {
+      "subj": "E24",
+      "pred": "occurredInYear",
+      "obj": "E23"
+    },
+    {
+      "subj": "E24",
+      "pred": "tookPlaceAt",
+      "obj": "E25"
+    },
+    {
+      "subj": "E25",
+      "pred": "locatedIn",
+      "obj": "E26"
+    },
+    {
+      "subj": "E1",
+      "pred": "wentOnTour",
+      "obj": "E27"
+    },
+    {
+      "subj": "E27",
+      "pred": "featuredWork",
+      "obj": "E16"
+    },
+    {
+      "subj": "E27",
+      "pred": "featuredWork",
+      "obj": "E18"
+    },
+    {
+      "subj": "E1",
+      "pred": "receivedAward",
+      "obj": "E28"
+    },
+    {
+      "subj": "E1",
+      "pred": "partOfCulture",
+      "obj": "E29"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "classes": [
+    "Album",
+    "Award",
+    "Event",
+    "Instrument",
+    "MusicBand",
+    "Person",
+    "Place",
+    "RecordLabel",
+    "Song",
+    "Studio",
+    "Year"
+  ],
+  "objectProperties": [
+    "composedBy",
+    "locatedIn",
+    "memberOf",
+    "occurredIn",
+    "occurredInYear",
+    "performedAt",
+    "plays",
+    "producedBy",
+    "receivedAward",
+    "recordedAt",
+    "releasedBy",
+    "uses"
+  ],
+  "domainRange": {
+    "memberOf": {
+      "domain": [
+        "MusicBand"
+      ],
+      "range": [
+        "Person"
+      ]
+    },
+    "composedBy": {
+      "domain": [
+        "Song"
+      ],
+      "range": [
+        "Person"
+      ]
+    },
+    "producedBy": {
+      "domain": [
+        "Album"
+      ],
+      "range": [
+        "Person"
+      ]
+    },
+    "releasedBy": {
+      "domain": [
+        "Album"
+      ],
+      "range": [
+        "RecordLabel"
+      ]
+    },
+    "recordedAt": {
+      "domain": [
+        "MusicBand"
+      ],
+      "range": [
+        "Studio"
+      ]
+    },
+    "performedAt": {
+      "domain": [
+        "MusicBand"
+      ],
+      "range": [
+        "Event"
+      ]
+    },
+    "occurredInYear": {
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Year"
+      ]
+    },
+    "occurredIn": {
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Place"
+      ]
+    },
+    "locatedIn": {
+      "domain": [
+        "Place"
+      ],
+      "range": [
+        "Place"
+      ]
+    },
+    "receivedAward": {
+      "domain": [
+        "MusicBand"
+      ],
+      "range": [
+        "Award"
+      ]
+    },
+    "plays": {
+      "domain": [
+        "Person"
+      ],
+      "range": [
+        "Instrument"
+      ]
+    },
+    "uses": {
+      "domain": [
+        "MusicBand"
+      ],
+      "range": [
+        "Instrument"
+      ]
+    }
+  }
+}

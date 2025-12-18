@@ -1,0 +1,1199 @@
+{
+  "mentions": {
+    "matching": {
+      "K1": 27,
+      "K2": 0,
+      "Miss": 14,
+      "Error": 9,
+      "gold_mentions_n": 41,
+      "pred_mentions_n": 36
+    },
+    "P_T_F1": {
+      "beta": 0.5,
+      "gamma": 0.5,
+      "K1": 27,
+      "K2": 0,
+      "Miss": 14,
+      "Error": 9,
+      "P": 0.6585365853658537,
+      "T": 0.75,
+      "F1": 0.7012987012987012
+    },
+    "debug": {
+      "exact_pairs": [
+        {
+          "gold": {
+            "mention_id": "M1",
+            "object_id": "E1",
+            "start": 7,
+            "end": 12,
+            "text": "Queen"
+          },
+          "pred": {
+            "mention_id": "M1",
+            "object_id": "E1",
+            "start": 7,
+            "end": 12,
+            "text": "Queen"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M7",
+            "object_id": "E4",
+            "start": 121,
+            "end": 136,
+            "text": "Фредди Меркьюри"
+          },
+          "pred": {
+            "mention_id": "M2",
+            "object_id": "E2",
+            "start": 121,
+            "end": 136,
+            "text": "Фредди Меркьюри"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M8",
+            "object_id": "E4",
+            "start": 563,
+            "end": 578,
+            "text": "Фредди Меркьюри"
+          },
+          "pred": {
+            "mention_id": "M3",
+            "object_id": "E2",
+            "start": 563,
+            "end": 578,
+            "text": "Фредди Меркьюри"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M9",
+            "object_id": "E4",
+            "start": 701,
+            "end": 716,
+            "text": "Фредди Меркьюри"
+          },
+          "pred": {
+            "mention_id": "M4",
+            "object_id": "E2",
+            "start": 701,
+            "end": 716,
+            "text": "Фредди Меркьюри"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M10",
+            "object_id": "E5",
+            "start": 160,
+            "end": 170,
+            "text": "Брайан Мэй"
+          },
+          "pred": {
+            "mention_id": "M5",
+            "object_id": "E3",
+            "start": 160,
+            "end": 170,
+            "text": "Брайан Мэй"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M11",
+            "object_id": "E5",
+            "start": 654,
+            "end": 664,
+            "text": "Брайан Мэй"
+          },
+          "pred": {
+            "mention_id": "M6",
+            "object_id": "E3",
+            "start": 654,
+            "end": 664,
+            "text": "Брайан Мэй"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M12",
+            "object_id": "E6",
+            "start": 193,
+            "end": 206,
+            "text": "Роджер Тейлор"
+          },
+          "pred": {
+            "mention_id": "M7",
+            "object_id": "E4",
+            "start": 193,
+            "end": 206,
+            "text": "Роджер Тейлор"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M13",
+            "object_id": "E7",
+            "start": 229,
+            "end": 239,
+            "text": "Джон Дикон"
+          },
+          "pred": {
+            "mention_id": "M8",
+            "object_id": "E5",
+            "start": 229,
+            "end": 239,
+            "text": "Джон Дикон"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M14",
+            "object_id": "E7",
+            "start": 839,
+            "end": 849,
+            "text": "Джон Дикон"
+          },
+          "pred": {
+            "mention_id": "M9",
+            "object_id": "E5",
+            "start": 839,
+            "end": 849,
+            "text": "Джон Дикон"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M18",
+            "object_id": "E11",
+            "start": 388,
+            "end": 391,
+            "text": "EMI"
+          },
+          "pred": {
+            "mention_id": "M12",
+            "object_id": "E8",
+            "start": 388,
+            "end": 391,
+            "text": "EMI"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M19",
+            "object_id": "E11",
+            "start": 464,
+            "end": 467,
+            "text": "EMI"
+          },
+          "pred": {
+            "mention_id": "M13",
+            "object_id": "E8",
+            "start": 464,
+            "end": 467,
+            "text": "EMI"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M21",
+            "object_id": "E13",
+            "start": 403,
+            "end": 418,
+            "text": "Elektra Records"
+          },
+          "pred": {
+            "mention_id": "M15",
+            "object_id": "E9",
+            "start": 403,
+            "end": 418,
+            "text": "Elektra Records"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M22",
+            "object_id": "E13",
+            "start": 758,
+            "end": 773,
+            "text": "Elektra Records"
+          },
+          "pred": {
+            "mention_id": "M14",
+            "object_id": "E9",
+            "start": 758,
+            "end": 773,
+            "text": "Elektra Records"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M23",
+            "object_id": "E14",
+            "start": 428,
+            "end": 448,
+            "text": "A Night at the Opera"
+          },
+          "pred": {
+            "mention_id": "M16",
+            "object_id": "E10",
+            "start": 428,
+            "end": 448,
+            "text": "A Night at the Opera"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M24",
+            "object_id": "E15",
+            "start": 484,
+            "end": 505,
+            "text": "Роем Томасом Бейкером"
+          },
+          "pred": {
+            "mention_id": "M17",
+            "object_id": "E11",
+            "start": 484,
+            "end": 505,
+            "text": "Роем Томасом Бейкером"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M25",
+            "object_id": "E16",
+            "start": 533,
+            "end": 550,
+            "text": "Bohemian Rhapsody"
+          },
+          "pred": {
+            "mention_id": "M18",
+            "object_id": "E12",
+            "start": 533,
+            "end": 550,
+            "text": "Bohemian Rhapsody"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M26",
+            "object_id": "E16",
+            "start": 1208,
+            "end": 1225,
+            "text": "Bohemian Rhapsody"
+          },
+          "pred": {
+            "mention_id": "M19",
+            "object_id": "E12",
+            "start": 1208,
+            "end": 1225,
+            "text": "Bohemian Rhapsody"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M27",
+            "object_id": "E17",
+            "start": 588,
+            "end": 605,
+            "text": "News of the World"
+          },
+          "pred": {
+            "mention_id": "M20",
+            "object_id": "E13",
+            "start": 588,
+            "end": 605,
+            "text": "News of the World"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M28",
+            "object_id": "E18",
+            "start": 625,
+            "end": 641,
+            "text": "We Will Rock You"
+          },
+          "pred": {
+            "mention_id": "M21",
+            "object_id": "E14",
+            "start": 625,
+            "end": 641,
+            "text": "We Will Rock You"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M29",
+            "object_id": "E18",
+            "start": 1228,
+            "end": 1244,
+            "text": "We Will Rock You"
+          },
+          "pred": {
+            "mention_id": "M22",
+            "object_id": "E14",
+            "start": 1228,
+            "end": 1244,
+            "text": "We Will Rock You"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M30",
+            "object_id": "E19",
+            "start": 668,
+            "end": 688,
+            "text": "We Are the Champions"
+          },
+          "pred": {
+            "mention_id": "M23",
+            "object_id": "E15",
+            "start": 668,
+            "end": 688,
+            "text": "We Are the Champions"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M31",
+            "object_id": "E20",
+            "start": 731,
+            "end": 739,
+            "text": "The Game"
+          },
+          "pred": {
+            "mention_id": "M24",
+            "object_id": "E16",
+            "start": 731,
+            "end": 739,
+            "text": "The Game"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M32",
+            "object_id": "E21",
+            "start": 795,
+            "end": 821,
+            "text": "Another One Bites the Dust"
+          },
+          "pred": {
+            "mention_id": "M25",
+            "object_id": "E17",
+            "start": 795,
+            "end": 821,
+            "text": "Another One Bites the Dust"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M33",
+            "object_id": "E22",
+            "start": 999,
+            "end": 1010,
+            "text": "Red Special"
+          },
+          "pred": {
+            "mention_id": "M30",
+            "object_id": "E22",
+            "start": 999,
+            "end": 1010,
+            "text": "Red Special"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M35",
+            "object_id": "E23",
+            "start": 1027,
+            "end": 1036,
+            "text": "1985 году"
+          },
+          "pred": {
+            "mention_id": "M31",
+            "object_id": "E23",
+            "start": 1027,
+            "end": 1036,
+            "text": "1985 году"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M36",
+            "object_id": "E24",
+            "start": 1074,
+            "end": 1082,
+            "text": "Live Aid"
+          },
+          "pred": {
+            "mention_id": "M32",
+            "object_id": "E24",
+            "start": 1074,
+            "end": 1082,
+            "text": "Live Aid"
+          },
+          "iou": 1.0
+        },
+        {
+          "gold": {
+            "mention_id": "M40",
+            "object_id": "E28",
+            "start": 1309,
+            "end": 1342,
+            "text": "Grammy Lifetime Achievement Award"
+          },
+          "pred": {
+            "mention_id": "M36",
+            "object_id": "E28",
+            "start": 1309,
+            "end": 1342,
+            "text": "Grammy Lifetime Achievement Award"
+          },
+          "iou": 1.0
+        }
+      ],
+      "partial_pairs": [],
+      "unmatched_gold_mentions": [
+        {
+          "mention_id": "M2",
+          "object_id": "E1",
+          "start": 869,
+          "end": 874,
+          "text": "Queen"
+        },
+        {
+          "mention_id": "M3",
+          "object_id": "E1",
+          "start": 1037,
+          "end": 1042,
+          "text": "Queen"
+        },
+        {
+          "mention_id": "M4",
+          "object_id": "E1",
+          "start": 1286,
+          "end": 1291,
+          "text": "Queen"
+        },
+        {
+          "mention_id": "M5",
+          "object_id": "E2",
+          "start": 20,
+          "end": 23,
+          "text": "рок"
+        },
+        {
+          "mention_id": "M6",
+          "object_id": "E3",
+          "start": 26,
+          "end": 34,
+          "text": "хард-рок"
+        },
+        {
+          "mention_id": "M15",
+          "object_id": "E8",
+          "start": 275,
+          "end": 290,
+          "text": "Trident Studios"
+        },
+        {
+          "mention_id": "M16",
+          "object_id": "E9",
+          "start": 326,
+          "end": 342,
+          "text": "Mountain Studios"
+        },
+        {
+          "mention_id": "M17",
+          "object_id": "E10",
+          "start": 363,
+          "end": 377,
+          "text": "Великобритании"
+        },
+        {
+          "mention_id": "M20",
+          "object_id": "E12",
+          "start": 397,
+          "end": 400,
+          "text": "США"
+        },
+        {
+          "mention_id": "M34",
+          "object_id": "E5",
+          "start": 1011,
+          "end": 1022,
+          "text": "Брайана Мэя"
+        },
+        {
+          "mention_id": "M37",
+          "object_id": "E25",
+          "start": 1110,
+          "end": 1125,
+          "text": "Wembley Stadium"
+        },
+        {
+          "mention_id": "M38",
+          "object_id": "E26",
+          "start": 1128,
+          "end": 1135,
+          "text": "Лондоне"
+        },
+        {
+          "mention_id": "M39",
+          "object_id": "E27",
+          "start": 1178,
+          "end": 1192,
+          "text": "The Magic Tour"
+        },
+        {
+          "mention_id": "M41",
+          "object_id": "E29",
+          "start": 1384,
+          "end": 1396,
+          "text": "рок-культуры"
+        }
+      ],
+      "unmatched_pred_mentions": [
+        {
+          "mention_id": "M10",
+          "object_id": "E6",
+          "start": 275,
+          "end": 290,
+          "text": "Trident Studios"
+        },
+        {
+          "mention_id": "M11",
+          "object_id": "E7",
+          "start": 326,
+          "end": 342,
+          "text": "Mountain Studios"
+        },
+        {
+          "mention_id": "M26",
+          "object_id": "E18",
+          "start": 888,
+          "end": 901,
+          "text": "электрогитару"
+        },
+        {
+          "mention_id": "M27",
+          "object_id": "E19",
+          "start": 903,
+          "end": 913,
+          "text": "бас-гитару"
+        },
+        {
+          "mention_id": "M28",
+          "object_id": "E20",
+          "start": 915,
+          "end": 922,
+          "text": "ударные"
+        },
+        {
+          "mention_id": "M29",
+          "object_id": "E21",
+          "start": 925,
+          "end": 935,
+          "text": "фортепиано"
+        },
+        {
+          "mention_id": "M33",
+          "object_id": "E25",
+          "start": 1110,
+          "end": 1125,
+          "text": "Wembley Stadium"
+        },
+        {
+          "mention_id": "M34",
+          "object_id": "E26",
+          "start": 1128,
+          "end": 1135,
+          "text": "Лондоне"
+        },
+        {
+          "mention_id": "M35",
+          "object_id": "E27",
+          "start": 1178,
+          "end": 1192,
+          "text": "The Magic Tour"
+        }
+      ]
+    }
+  },
+  "relations": {
+    "matching": {
+      "K1": 10,
+      "K2": 1,
+      "Miss": 20,
+      "Error": 17,
+      "gold_relations_n": 31,
+      "pred_relations_n": 28,
+      "mappable_pred_relations_n": 16,
+      "unmappable_pred_relations_n": 12
+    },
+    "P_T_F1": {
+      "beta": 0.5,
+      "gamma": 0.5,
+      "K1": 10,
+      "K2": 1,
+      "Miss": 20,
+      "Error": 17,
+      "P": 0.22580645161290322,
+      "T": 0.25,
+      "F1": 0.23728813559322032
+    },
+    "entity_mapping": {
+      "pred_entities_mapped_n": 19,
+      "pred_to_gold_entity": {
+        "E1": "E1",
+        "E2": "E4",
+        "E3": "E5",
+        "E4": "E6",
+        "E5": "E7",
+        "E8": "E11",
+        "E9": "E13",
+        "E10": "E14",
+        "E11": "E15",
+        "E12": "E16",
+        "E13": "E17",
+        "E14": "E18",
+        "E15": "E19",
+        "E16": "E20",
+        "E17": "E21",
+        "E22": "E22",
+        "E23": "E23",
+        "E24": "E24",
+        "E28": "E28"
+      }
+    },
+    "debug": {
+      "exact_pairs": [
+        {
+          "gold": {
+            "subj": "E14",
+            "pred": "releasedBy",
+            "obj": "E11"
+          },
+          "pred": {
+            "subj": "E10",
+            "pred": "releasedBy",
+            "obj": "E8"
+          },
+          "score": 2,
+          "pred_mapped": [
+            "E14",
+            "releasedBy",
+            "E11"
+          ]
+        },
+        {
+          "gold": {
+            "subj": "E14",
+            "pred": "producedBy",
+            "obj": "E15"
+          },
+          "pred": {
+            "subj": "E10",
+            "pred": "producedBy",
+            "obj": "E11"
+          },
+          "score": 2,
+          "pred_mapped": [
+            "E14",
+            "producedBy",
+            "E15"
+          ]
+        },
+        {
+          "gold": {
+            "subj": "E16",
+            "pred": "composedBy",
+            "obj": "E4"
+          },
+          "pred": {
+            "subj": "E12",
+            "pred": "composedBy",
+            "obj": "E2"
+          },
+          "score": 2,
+          "pred_mapped": [
+            "E16",
+            "composedBy",
+            "E4"
+          ]
+        },
+        {
+          "gold": {
+            "subj": "E18",
+            "pred": "composedBy",
+            "obj": "E5"
+          },
+          "pred": {
+            "subj": "E14",
+            "pred": "composedBy",
+            "obj": "E3"
+          },
+          "score": 2,
+          "pred_mapped": [
+            "E18",
+            "composedBy",
+            "E5"
+          ]
+        },
+        {
+          "gold": {
+            "subj": "E19",
+            "pred": "composedBy",
+            "obj": "E4"
+          },
+          "pred": {
+            "subj": "E15",
+            "pred": "composedBy",
+            "obj": "E2"
+          },
+          "score": 2,
+          "pred_mapped": [
+            "E19",
+            "composedBy",
+            "E4"
+          ]
+        },
+        {
+          "gold": {
+            "subj": "E20",
+            "pred": "releasedBy",
+            "obj": "E13"
+          },
+          "pred": {
+            "subj": "E16",
+            "pred": "releasedBy",
+            "obj": "E9"
+          },
+          "score": 2,
+          "pred_mapped": [
+            "E20",
+            "releasedBy",
+            "E13"
+          ]
+        },
+        {
+          "gold": {
+            "subj": "E21",
+            "pred": "composedBy",
+            "obj": "E7"
+          },
+          "pred": {
+            "subj": "E17",
+            "pred": "composedBy",
+            "obj": "E5"
+          },
+          "score": 2,
+          "pred_mapped": [
+            "E21",
+            "composedBy",
+            "E7"
+          ]
+        },
+        {
+          "gold": {
+            "subj": "E1",
+            "pred": "performedAt",
+            "obj": "E24"
+          },
+          "pred": {
+            "subj": "E1",
+            "pred": "performedAt",
+            "obj": "E24"
+          },
+          "score": 2,
+          "pred_mapped": [
+            "E1",
+            "performedAt",
+            "E24"
+          ]
+        },
+        {
+          "gold": {
+            "subj": "E24",
+            "pred": "occurredInYear",
+            "obj": "E23"
+          },
+          "pred": {
+            "subj": "E24",
+            "pred": "occurredInYear",
+            "obj": "E23"
+          },
+          "score": 2,
+          "pred_mapped": [
+            "E24",
+            "occurredInYear",
+            "E23"
+          ]
+        },
+        {
+          "gold": {
+            "subj": "E1",
+            "pred": "receivedAward",
+            "obj": "E28"
+          },
+          "pred": {
+            "subj": "E1",
+            "pred": "receivedAward",
+            "obj": "E28"
+          },
+          "score": 2,
+          "pred_mapped": [
+            "E1",
+            "receivedAward",
+            "E28"
+          ]
+        }
+      ],
+      "partial_pairs": [
+        {
+          "gold": {
+            "subj": "E1",
+            "pred": "releasedBy",
+            "obj": "E11"
+          },
+          "pred": {
+            "subj": "E13",
+            "pred": "releasedBy",
+            "obj": "E8"
+          },
+          "score": 1,
+          "pred_mapped": [
+            "E17",
+            "releasedBy",
+            "E11"
+          ]
+        }
+      ],
+      "unmatched_gold_relations": [
+        {
+          "subj": "E1",
+          "pred": "playsGenre",
+          "obj": "E2"
+        },
+        {
+          "subj": "E1",
+          "pred": "playsGenre",
+          "obj": "E3"
+        },
+        {
+          "subj": "E1",
+          "pred": "hasMember",
+          "obj": "E4"
+        },
+        {
+          "subj": "E1",
+          "pred": "hasMember",
+          "obj": "E5"
+        },
+        {
+          "subj": "E1",
+          "pred": "hasMember",
+          "obj": "E6"
+        },
+        {
+          "subj": "E1",
+          "pred": "hasMember",
+          "obj": "E7"
+        },
+        {
+          "subj": "E1",
+          "pred": "recordedAt",
+          "obj": "E8"
+        },
+        {
+          "subj": "E1",
+          "pred": "recordedAt",
+          "obj": "E9"
+        },
+        {
+          "subj": "E1",
+          "pred": "releasedBy",
+          "obj": "E13"
+        },
+        {
+          "subj": "E14",
+          "pred": "includesWork",
+          "obj": "E16"
+        },
+        {
+          "subj": "E17",
+          "pred": "includesWork",
+          "obj": "E18"
+        },
+        {
+          "subj": "E17",
+          "pred": "includesWork",
+          "obj": "E19"
+        },
+        {
+          "subj": "E20",
+          "pred": "includesWork",
+          "obj": "E21"
+        },
+        {
+          "subj": "E5",
+          "pred": "usesInstrument",
+          "obj": "E22"
+        },
+        {
+          "subj": "E24",
+          "pred": "tookPlaceAt",
+          "obj": "E25"
+        },
+        {
+          "subj": "E25",
+          "pred": "locatedIn",
+          "obj": "E26"
+        },
+        {
+          "subj": "E1",
+          "pred": "wentOnTour",
+          "obj": "E27"
+        },
+        {
+          "subj": "E27",
+          "pred": "featuredWork",
+          "obj": "E16"
+        },
+        {
+          "subj": "E27",
+          "pred": "featuredWork",
+          "obj": "E18"
+        },
+        {
+          "subj": "E1",
+          "pred": "partOfCulture",
+          "obj": "E29"
+        }
+      ],
+      "unmatched_pred_relations": [
+        {
+          "orig": {
+            "subj": "E1",
+            "pred": "memberOf",
+            "obj": "E2"
+          },
+          "mapped": [
+            "E1",
+            "memberOf",
+            "E4"
+          ],
+          "mappable": true
+        },
+        {
+          "orig": {
+            "subj": "E1",
+            "pred": "memberOf",
+            "obj": "E3"
+          },
+          "mapped": [
+            "E1",
+            "memberOf",
+            "E5"
+          ],
+          "mappable": true
+        },
+        {
+          "orig": {
+            "subj": "E1",
+            "pred": "memberOf",
+            "obj": "E4"
+          },
+          "mapped": [
+            "E1",
+            "memberOf",
+            "E6"
+          ],
+          "mappable": true
+        },
+        {
+          "orig": {
+            "subj": "E1",
+            "pred": "memberOf",
+            "obj": "E5"
+          },
+          "mapped": [
+            "E1",
+            "memberOf",
+            "E7"
+          ],
+          "mappable": true
+        },
+        {
+          "orig": {
+            "subj": "E1",
+            "pred": "recordedAt",
+            "obj": "E6"
+          },
+          "mapped": null,
+          "mappable": false
+        },
+        {
+          "orig": {
+            "subj": "E1",
+            "pred": "recordedAt",
+            "obj": "E7"
+          },
+          "mapped": null,
+          "mappable": false
+        },
+        {
+          "orig": {
+            "subj": "E24",
+            "pred": "occurredIn",
+            "obj": "E25"
+          },
+          "mapped": null,
+          "mappable": false
+        },
+        {
+          "orig": {
+            "subj": "E25",
+            "pred": "locatedIn",
+            "obj": "E26"
+          },
+          "mapped": null,
+          "mappable": false
+        },
+        {
+          "orig": {
+            "subj": "E1",
+            "pred": "performedAt",
+            "obj": "E27"
+          },
+          "mapped": null,
+          "mappable": false
+        },
+        {
+          "orig": {
+            "subj": "E3",
+            "pred": "plays",
+            "obj": "E18"
+          },
+          "mapped": null,
+          "mappable": false
+        },
+        {
+          "orig": {
+            "subj": "E3",
+            "pred": "plays",
+            "obj": "E22"
+          },
+          "mapped": [
+            "E5",
+            "plays",
+            "E22"
+          ],
+          "mappable": true
+        },
+        {
+          "orig": {
+            "subj": "E5",
+            "pred": "plays",
+            "obj": "E19"
+          },
+          "mapped": null,
+          "mappable": false
+        },
+        {
+          "orig": {
+            "subj": "E4",
+            "pred": "plays",
+            "obj": "E20"
+          },
+          "mapped": null,
+          "mappable": false
+        },
+        {
+          "orig": {
+            "subj": "E1",
+            "pred": "uses",
+            "obj": "E18"
+          },
+          "mapped": null,
+          "mappable": false
+        },
+        {
+          "orig": {
+            "subj": "E1",
+            "pred": "uses",
+            "obj": "E19"
+          },
+          "mapped": null,
+          "mappable": false
+        },
+        {
+          "orig": {
+            "subj": "E1",
+            "pred": "uses",
+            "obj": "E20"
+          },
+          "mapped": null,
+          "mappable": false
+        },
+        {
+          "orig": {
+            "subj": "E1",
+            "pred": "uses",
+            "obj": "E21"
+          },
+          "mapped": null,
+          "mappable": false
+        }
+      ]
+    }
+  },
+  "overall": {
+    "matching": {
+      "K1": 37,
+      "K2": 1,
+      "Miss": 34,
+      "Error": 26
+    },
+    "P_T_F1": {
+      "beta": 0.5,
+      "gamma": 0.5,
+      "K1": 37,
+      "K2": 1,
+      "Miss": 34,
+      "Error": 26,
+      "P": 0.3472222222222222,
+      "T": 0.390625,
+      "F1": 0.3676470588235294
+    }
+  }
+}
